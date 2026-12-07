@@ -1,0 +1,12 @@
+PlayKanpur logo
+Created with the built-in image generator, transparent background enabled.
+Final asset: playkanpur-logo.png
+
+Use case: logo-brand
+Asset type: finished primary horizontal logo for the PlayKanpur sports turf-booking website.
+Primary request: Design ONE original, polished, highly legible logo. A single compact emblem on the left, the exact wordmark "PLAYKANPUR" on the right, all on a genuinely transparent background.
+Brand context: Kanpur-first cricket and football turf booking and local sports squads. Existing website has a rich forest green, fresh lime, cream palette and large condensed sports typography. The logo should feel local, confident, energetic, modern, and welcoming.
+Emblem: a simple forward-leaning cricket wicket/pitch symbol with three substantial geometric green strokes and a small lime cricket ball accent; subtly integrate the silhouette of a P if elegant. Maximum two or three visual ideas, keep the symbol immediately recognisable and strong at favicon size. Do not add an illustrated player, soccer ball, skyline, shield, laurels or extra ornaments.
+Wordmark: exact text "PLAYKANPUR", spelled P L A Y K A N P U R. Custom bold condensed sans-serif athletic lettering, clean readable counters, mostly upright or slightly forward, carefully kerned, coherent with the mark. Forest green lettering. No tagline or other text.
+Composition: single horizontal lockup, emblem at left with comfortable space before wordmark, optically centered vertically, generous clearspace around complete logo. Fit an approximately 3:1 landscape canvas; the artwork itself fills most of the width without cutting off anything.
+Style: clean flat vector-like logo aesthetic, crisp edges, solid shapes, just forest green #174c3b and a restrained lime #ddf782 accent. No gradients, no shadows, no mockup or paper texture, no presentation board, no variants. Transparent background.

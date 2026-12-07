@@ -1,0 +1,9 @@
+PlayKanpur round DP logo
+Created with the built-in image generator. Opaque PNG with a forest green circular badge and off-white outer corners, suitable for circular profile cropping.
+Final asset: playkanpur-round-dp.png
+
+Use case: logo-brand.
+Create one new round DP badge for the PLAYKANPUR sports brand. Use the supplied horizontal logo ONLY as a branding reference for the recognisable P-shaped cricket wicket and lime cricket ball emblem.
+Square 1024x1024 image, opaque warm off-white #fafbf7 canvas, a perfectly circular solid forest-green #174c3b disc centered with an even 3% outer margin. All of the disc must be completely filled and opaque with uniform green: no holes, no transparent pixels, no black shapes, no smudges, no mottling.
+In the disc, place the reference's three thick wicket strokes and P outline in solid warm cream #f7f8ea with the same lime #ddf782 ball and curved flight stroke, dark-green ball seams. Large emblem occupying upper two thirds, optically balanced. Below it, the exact word "PLAYKANPUR" in bold condensed cream sans-serif, clearly readable on one line comfortably inside the disc. Letter spelling exactly P L A Y K A N P U R.
+Keep emblem and lettering entirely inside a safe circular profile crop. Flat clean logo artwork, solid colours, crisp vector-like edges. No gradients, shading, texturing, shadows, ornaments, other text, mockup, alternate versions or presentation board. This is one profile-picture logo.
