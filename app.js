@@ -125,3 +125,5 @@ $('#about-preview').addEventListener('click',()=>openDialog(`<div class="modal-h
 $('.mobile-menu').addEventListener('click',()=>{const open=$('header nav').classList.toggle('open');$('.mobile-menu').setAttribute('aria-expanded',String(open));$('.mobile-menu').setAttribute('aria-label',open?'Close navigation':'Open navigation');});
 $$('header nav a').forEach(a=>a.addEventListener('click',()=>{$('header nav').classList.remove('open');$('.mobile-menu').setAttribute('aria-expanded','false');$('.mobile-menu').setAttribute('aria-label','Open navigation');}));
 renderVenues();renderGames();updateCount();
+
+window.PlayKanpurUI = {openDialog, toast, escapeHTML, money, today};
