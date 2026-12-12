@@ -17,6 +17,8 @@
 .live-tools,.live-row-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
 .live-badge { display:inline-block; background:#e6efdd; color:#174c3b; padding:4px 9px; border-radius:6px; font:600 12px 'DM Sans',sans-serif; text-transform:capitalize; }
 .live-error { color:#a12727; font-weight:600; overflow-wrap:anywhere; }
+.modal-content { overflow-wrap:anywhere; }
+.load-older { margin:12px 0 20px; }
 .live-consent { display:flex; align-items:flex-start; gap:10px; margin:20px 0; font-size:14px; line-height:1.6; }
 .live-consent input { width:18px; height:18px; flex-shrink:0; margin-top:3px; }
 .live-subtitle { margin:28px 0 12px; }

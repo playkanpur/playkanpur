@@ -127,3 +127,21 @@ $$('header nav a').forEach(a=>a.addEventListener('click',()=>{$('header nav').cl
 renderVenues();renderGames();updateCount();
 
 window.PlayKanpurUI = {openDialog, toast, escapeHTML, money, today};
+
+// A failed booking bundle must never expose the old browser-only demo as live inventory.
+if (window.PLAYKANPUR_CONFIG?.enabled) {
+ $('#discover').hidden=true; $('#squad').hidden=true;
+ const note=document.createElement('section');note.id='live-boot';note.className='shell section';
+ note.innerHTML='<p role="status">Loading PlayKanpur bookings… If this message remains, refresh the page or try again shortly.</p>';
+ $('#discover').before(note);
+ document.addEventListener('click',e=>{
+  if(!window.PLAYKANPUR_LIVE_READY&&e.target.closest('#my-bookings,#owner-open,#about-preview,[data-book],[data-game]')){
+   e.preventDefault();e.stopImmediatePropagation();toast('Booking system is loading. Refresh the page or try again shortly.');
+  }
+ },true);
+ document.addEventListener('submit',e=>{
+  if(!window.PLAYKANPUR_LIVE_READY&&e.target.id==='turf-search'){
+   e.preventDefault();e.stopImmediatePropagation();toast('Booking system is loading. Refresh the page or try again shortly.');
+  }
+ },true);
+}
