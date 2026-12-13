@@ -8,7 +8,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23174c3b'/%3E%3Cpath d='M13 10v21m7-21v21m7-21v21M10 10h20' stroke='%23d8f76c' stroke-width='3'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=949e46d67f83"><script defer src="config.js?v=639a8c069fec"></script><script defer src="app.js?v=d2f9c29b0a81"></script><script type="module" src="live.js?v=5a5e61e346ce"></script>
+  <link rel="stylesheet" href="styles.css?v=57d4abd40ddb"><script defer src="config.js?v=639a8c069fec"></script><script defer src="app.js?v=d2f9c29b0a81"></script><script type="module" src="live.js?v=f35f921d84e6"></script>
 </head>
 <body>
   <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -27,7 +27,7 @@
   </defs></svg>
   <header class="site-header shell">
     <a href="#" class="brand" aria-label="PlayKanpur home"><span class="brand-icon"><i></i><i></i><i></i></span><span>PLAY<span class="brand-light">KANPUR</span><small>GET OUT. GET IN THE GAME.</small></span></a>
-    <nav aria-label="Main navigation"><a class="active" href="#discover">Find a turf</a><a href="#squad">Find your squad</a><a href="#how-it-works">How it works</a></nav>
+    <nav aria-label="Main navigation"><a class="active" href="#discover">Find a turf</a><a href="#squad">Find your squad</a><a href="#tournaments">Tournaments</a><a href="#how-it-works">How it works</a></nav>
     <div class="header-actions"><span class="location"><svg class="icon"><use href="#i-pin"/></svg>Kanpur, UP</span><button class="bookings-button" id="my-bookings"><svg class="icon"><use href="#i-calendar"/></svg>My games <span id="booking-count" hidden></span></button><button class="mobile-menu icon-button" aria-label="Open navigation" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button></div>
   </header>
   <main>
@@ -43,6 +43,7 @@
       <p class="results-note" id="results-note" aria-live="polite"></p><div class="venue-grid" id="venue-grid"></div><div class="empty-state" id="empty-venues" hidden><svg class="icon"><use href="#i-search"/></svg><h3>No grounds in this line-up.</h3><p>Try another neighbourhood or explore all sports.</p><button class="button dark" id="reset-filters">Reset filters</button></div>
     </section>
     <section class="squad-section" id="squad" aria-labelledby="squad-title"><div class="shell squad-layout"><div class="squad-copy"><p class="eyebrow light">LESS “WHO’S COMING?”</p><h2 id="squad-title">YOUR GAME.<br>YOUR KIND<br>OF <span>PEOPLE.</span></h2><p>One player short? Or just looking for a game?<br>There’s always room in the right squad.</p><div class="squad-pills"><span>Meet local players</span><span>Split the cost</span><span>Just show up</span></div><small>Sample games · Try joining a squad in this preview.</small></div><div class="games-list" id="games-list"></div></div></section>
+    <section class="shell section cup-section" id="tournaments" aria-labelledby="cup-heading"><h2 id="cup-heading">Tournaments.</h2><p>Tournament registration is available when the live service is connected.</p></section>
     <section class="how-section shell section" id="how-it-works"><div class="section-heading"><div><p class="eyebrow">THE ONLY PLAN YOU NEED</p><h2>A little planning. A lot of playing.</h2></div></div><div class="steps"><article><span class="step-icon"><svg class="icon"><use href="#i-search"/></svg></span><h3>Find your ground</h3><p>Pick a sport and a neighbourhood.<br>Find a space that fits your game.</p></article><article><span class="step-icon"><svg class="icon"><use href="#i-calendar"/></svg></span><h3>Pick your moment</h3><p>Choose a day and time. See your total<br>before you make a plan.</p></article><article><span class="step-icon"><svg class="icon"><use href="#i-people"/></svg></span><h3>Bring the squad</h3><p>Work out everyone’s share.<br>Less maths. More match.</p></article></div></section>
     <section class="owner-section shell"><div><p class="eyebrow">GOT A GROUND IN KANPUR?</p><h2>Your turf. Their next favourite spot.</h2><p>Help shape Kanpur’s next sporting community.</p></div><button class="button dark" id="owner-open">List your turf <svg class="icon"><use href="#i-ball"/></svg></button><span class="owner-field" aria-hidden="true"></span></section>
   </main>
